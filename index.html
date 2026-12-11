@@ -176,21 +176,21 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05}
     </div>
     <div class="cols">
       <div><h3>The building</h3><ul>
+        <li>Gated entry, paid for and scheduled<span>2027</span></li>
+        <li>Plumbing and fire safety to current code<span>2025</span></li>
         <li>New roof, to current Naples code<span>2024</span></li>
         <li>Elevator rebuilt and state-certified<span>2024</span></li>
         <li>Balconies restored<span>2024</span></li>
         <li>New club room, lobby and pool baths<span>2024</span></li>
-        <li>Plumbing and fire safety to current code<span>2025</span></li>
-        <li>Gated entry, planned<span>2027</span></li>
       </ul></div>
       <div><h3>The condo</h3><ul>
-        <li>kitchen and baths rennovated<span>2004</span></li>
-        <li>Wool bedroom carpet, plantation shutters<span>2014</span></li> 
-        <li>Bamboo floors<span>2014</span></li>
-        <li>Interior Painted<span>2014</span></li>
+        <li>New HVAC and air handler<span>2025</span></li>
+        <li>New electric hurricane shutters<span>2024</span></li>
         <li>New water heater<span>2024</span></li>
-        <li>New electric hurrican shutters<span>2024</span></li> 
-        <li>New HVAC and handler<span>2025</span></li>
+        <li>Bamboo floors<span>2014</span></li>
+        <li>Interior painted<span>2014</span></li>
+        <li>Wool bedroom carpet, plantation shutters<span>2014</span></li>
+        <li>Kitchen and baths renovated<span>2004</span></li>
       </ul></div>
     </div>
   </div>
@@ -276,13 +276,13 @@ footer{padding:28px 0 40px;font-size:13px;color:var(--mute)}
 {
   const rooms=[
     {name:"Living and dining",note:"One open room of about 500 square feet, with bamboo floors throughout.",before:"img/living-before.jpg",after:"img/living-after.jpg"},
+    {name:"Balcony",note:"Screened, 30 feet long, facing the Gulf. Before photo taken prior to the building's balcony restoration.",before:"img/balcony-before.jpg",after:"img/balcony-after.jpg"},
     {name:"Living and dining, toward the Gulf",note:"From the dining table to the balcony doors, one long room facing the water.",before:"img/view-room-before.jpg",after:"img/view-room-staged.jpg"},
     {name:"Kitchen",note:"Renovated in 2004. The cabinets and appliances are the same; only paint, a fan and fixtures change.",before:"img/kitchen-before.jpg",after:"img/kitchen-after.jpg"},
     {name:"Main bedroom",note:"Sliding doors open straight onto the balcony and the Gulf.",before:"img/bedroom1-before.jpg",after:"img/bedroom1-after.jpg"},
     {name:"Second bedroom",note:"Plantation shutters and wool carpet, added in 2014.",before:"img/bedroom2-before.jpg",after:"img/bedroom2-after.jpg"},
     {name:"Main bath",note:"The marble vanity and glass shower stay.",before:"img/bath1-before.jpg",after:"img/bath1-after.jpg"},
-    {name:"Second bath",note:"New paint, mirror and hardware.",before:"img/bath2-before.jpg",after:"img/bath2-after.jpg"},
-    {name:"Balcony",note:"Screened, 30 feet long, facing the Gulf. Before photo taken prior to the building's balcony restoration.",before:"img/balcony-before.jpg",after:"img/balcony-after.jpg"}
+    {name:"Second bath",note:"New paint, mirror and hardware.",before:"img/bath2-before.jpg",after:"img/bath2-after.jpg"}
   ];  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const arrows='<svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>';
   document.getElementById("rooms").innerHTML=rooms.map((r,i)=>`
